@@ -4,5 +4,3 @@ It can be used like a backyard telescope, but with far clearer images provided b
 
 There will be more versions released to the store, and this code has a start on them.  
 
-<a href="hellouniverse://M%20104?P/DSS2/color?.3">M104</a>
-
